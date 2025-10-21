@@ -12,12 +12,22 @@
             <legend>Datos personales</legend>
         <p>
             <label for="nom">Nombre:</label>
-            <input type="text" maxlength="6" name="Nombre"
+            <input type="text" maxlength="6" name="nombre" required
+            placeholder="Escriba su nombre completo"
             id="nom">
+        </p>
+        <p>
+            <label for="pob">Poblacion:</label>
+            <input type="text" value="Alcazar de San Juan" maxlength="50"
+             name="pob" autofocus
+            id="pob">
         </p>
          <p>
             <label for="contrase">Contraseña:</label>
-            <input type="password" maxlength="6" name="contrase"
+            <input type="password" 
+            maxlength="6"
+            minlength="4"          
+            name="contrase"
             id="contrase">
         </p>
         <p>
